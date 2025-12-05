@@ -1,0 +1,36 @@
+# Marp CLI Configuration
+inputDir: .
+output: ./dist/
+engine: @marp-team/marp-core
+watch: true
+server: true
+preview: true
+
+# Theme settings
+themeSet: ./themes/
+
+# PDF options
+pdf:
+  format: A4
+  landscape: true
+  margin: 0
+
+# HTML options
+html:
+  template: bespoke
+
+# PowerPoint options
+pptx: true
+
+# Image options
+images:
+  jpeg:
+    quality: 90
+  png:
+    quality: 90
+
+# Allow local files
+allowLocalFiles: true
+
+# Security
+ogImage: false

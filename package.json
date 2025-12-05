@@ -1,0 +1,45 @@
+{
+  "name": "marp-product-documentation",
+  "version": "1.0.0",
+  "description": "Product Documentation Presentation using Marp - Maintainable in version control",
+  "main": "slides.md",
+  "scripts": {
+    "build": "marp slides.md --output slides.html",
+    "build-pdf": "marp slides.md --pdf --output slides.pdf",
+    "build-pptx": "marp slides.md --pptx --output slides.pptx",
+    "serve": "marp --server slides.md",
+    "watch": "marp --watch slides.md",
+    "preview": "marp --preview slides.md",
+    "build-all": "npm run build && npm run build-pdf && npm run build-pptx"
+  },
+  "keywords": [
+    "marp",
+    "presentation",
+    "documentation",
+    "markdown",
+    "slides",
+    "technical-writing"
+  ],
+  "author": {
+    "name": "Technical Writer",
+    "email": "24ds2000137@ds.study.iitm.ac.in"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^3.4.0",
+    "@marp-team/marp-core": "^3.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/[USERNAME]/marp-product-documentation.git"
+  },
+  "homepage": "https://raw.githubusercontent.com/[USERNAME]/marp-product-documentation/main/slides.md",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "marp": {
+    "inputDir": "./",
+    "output": "./dist/",
+    "themeSet": "./themes/"
+  }
+}
